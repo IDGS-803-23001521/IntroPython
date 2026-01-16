@@ -18,7 +18,6 @@ lista=[]
 while into<20:
     num=int(input("Por favor, ingrese 20 numeros, entre ellos repetidos y no repetidos: "))
     lista.append(num)
-    print(lista)
     into+=1
 
 lista.sort()
@@ -49,5 +48,6 @@ for num in lista:
 pares.sort()
 impares.sort()
 
+print("")
 print("Números pares:", pares)
 print("Números impares:", impares)
